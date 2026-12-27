@@ -1,0 +1,27 @@
+function errorHandler(err, req, res, next) {
+  if (res.headersSent) {
+    return next(err);
+  }
+
+  // Only treat body-parser JSON syntax failures as 400; file-read JSON errors fall through to 500
+  if (err instanceof SyntaxError && err.status === 400 && 'body' in err) {
+    return res.status(400).json({
+      error: {
+        status: 400,
+        message: 'Invalid JSON in request body'
+      }
+    });
+  }
+
+  console.error(`[${new Date().toISOString()}] ${req.id || 'no-id'} Unhandled error:`, err);
+
+  return res.status(500).json({
+    error: {
+      status: 500,
+      message: 'Internal server error',
+      requestId: req.id
+    }
+  });
+}
+
+module.exports = errorHandler;
