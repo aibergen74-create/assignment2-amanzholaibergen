@@ -1,0 +1,56 @@
+[
+  {
+    "id": "a1b2c3d4-1111-4000-8000-000000000001",
+    "title": "Astana Hub Tech Meetup",
+    "city": "Astana",
+    "date": "2026-04-15",
+    "capacity": 120,
+    "createdAt": "2026-03-01T09:00:00.000Z",
+    "updatedAt": "2026-03-01T09:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-2222-4000-8000-000000000002",
+    "title": "Node.js Backend Workshop",
+    "city": "Almaty",
+    "date": "2026-05-02",
+    "capacity": 45,
+    "createdAt": "2026-03-02T11:30:00.000Z",
+    "updatedAt": "2026-03-02T11:30:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-3333-4000-8000-000000000003",
+    "title": "AITU Spring Hackathon",
+    "city": "Astana",
+    "date": "2026-05-20",
+    "capacity": 200,
+    "createdAt": "2026-03-03T14:15:00.000Z",
+    "updatedAt": "2026-03-03T14:15:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-4444-4000-8000-000000000004",
+    "title": "JavaScript Community Day",
+    "city": "Almaty",
+    "date": "2026-06-10",
+    "capacity": 150,
+    "createdAt": "2026-03-04T10:00:00.000Z",
+    "updatedAt": "2026-03-04T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-5555-4000-8000-000000000005",
+    "title": "Cloud & DevOps Conference",
+    "city": "Shymkent",
+    "date": "2026-06-25",
+    "capacity": 80,
+    "createdAt": "2026-03-05T16:45:00.000Z",
+    "updatedAt": "2026-03-05T16:45:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-6666-4000-8000-000000000006",
+    "title": "Student Career Fair",
+    "city": "Astana",
+    "date": "2026-07-08",
+    "capacity": 300,
+    "createdAt": "2026-03-06T08:20:00.000Z",
+    "updatedAt": "2026-03-06T08:20:00.000Z"
+  }
+]
